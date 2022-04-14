@@ -27,7 +27,7 @@ PermissionManager.attachClient(client);
 
 There are few methods in the Client to make it easier to handle the object, here is a list of all methods with their description and an example of how to use them.
 
-#### sendMessage(String message);
+#### sendMessage(msg);
 The `client.sendMessage(msg);` method is used to send a string message to the client, it will call it's channel and `.writeAndFlush(msg);` to the client.
 Example: 
 ```java
@@ -38,7 +38,7 @@ public void NotifyClients(Client[] clients){
 }
 ```
 
-#### attachPermission(Permission permission) | attachPermission(String permission)
+#### attachPermission(perm)
 The `client.attachPermission(perm);` method will attach a new Permission object to the client's permissionMap. You need to supply a Permission object or a string representing the name of the permission. Once attached, the client will now have the permission x to do y action.
 Example:
 ```java
@@ -51,7 +51,7 @@ public void processPurchase(Client client, Gift gift){
 }
 ```
 
-#### detachPermission(Permission permission) | detachPermission(String permission)
+#### detachPermission(perm)
 The `client.detachPermission(perm);` method will detach a permission from the permissionMap of the client. You need to supply the permission object or a string representing the name of the permission. Once detached, the client won't be able to execute y action.
 Example:
 ```java
@@ -64,7 +64,7 @@ public void removeMailPermAllUsers(){
 }
 ```
 
-#### hasPermission(Permission permission) | hasPermission(String permission)
+#### hasPermission(perm)
 The `client.hasPermission(perm);` method will look if a client has the x permission in it's permissionMap or in it's group's permissionMap.
 Example:
 ```java
