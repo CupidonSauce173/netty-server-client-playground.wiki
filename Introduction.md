@@ -24,8 +24,8 @@ For now, the server is only used for clients to connect and chat.
 ## WikiMap 
 This wiki is used for the listing the API, bugs & other useful information about the client & server. Here is the links for each pages.
 
-1. Objects
-2. CommandManager
-3. GroupManager
-4. PermissionManager
-5. EventManager
+1. [Objects](https://github.com/CupidonSauce173/netty-server-client-playground/wiki/Objects)
+2. [CommandManager](https://github.com/CupidonSauce173/netty-server-client-playground/wiki/CommandManager)
+3. [GroupManager](https://github.com/CupidonSauce173/netty-server-client-playground/wiki/GroupManager)
+4. [PermissionManager](https://github.com/CupidonSauce173/netty-server-client-playground/wiki/PermissionManager)
+5. [EventManager](https://github.com/CupidonSauce173/netty-server-client-playground/wiki/EventManager)
