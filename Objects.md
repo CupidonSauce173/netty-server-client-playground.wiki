@@ -7,10 +7,10 @@ Here's an example of how to create a client.
 ```java
 // channel being a io.netty.channel.Channel instance.
 Client client = Client.newBuilder()
-        .setDisplayName(username)
-        .setGroup(GroupManager.getGroup("Default"))
-        .setChannel(channel)
-        .build();
+        .setDisplayName(username) // Display name in the chat.
+        .setGroup(GroupManager.getGroup("Default")) // Group attached to the client
+        .setChannel(channel) // Netty channel 
+        .build(); // Build to a Client object.
 ```
 
 When you are done creating the new client object, you need to register it via the `ClientManager.registerClient();` method as shown below.
@@ -109,8 +109,27 @@ The `registerExecutable(sender, args);` method is used to execute a block of cod
 [See more in the CommandManager page](https://github.com/CupidonSauce173/netty-server-client-playground/wiki/CommandManager)
 
 ### Group
+The group class is used to merge multiple features together without spreading them across the clients every times they join, instead of adding 20 permissions for each users, you can just add a group having those 20 permissions.
 
+You can create a new group by using it's `Group.newBuilder();` method.
+Example:
+```java
+Group defaultGroup = Group.newBuilder()
+    .setName("Default") // Name of the group
+    .setTag("[Def]") // Tag shown next to the client in the chat
+    .setPriority(0) // Priority (lower = most important), defines the front's group.
+    .setPermissions(permissionMap) // List of permissions attached to the group.
+    .setInvisible(false) // If the group is invisible in chat.
+    .build(); // Build the group to get a Group class.
+```
+When you are done creating your Group instance, you need to register the group with the GroupManager like this:
+```java
+GroupManager.registerGroup(defaultGroup);
+```
+[See more in the GroupManager page](https://github.com/CupidonSauce173/netty-server-client-playground/wiki/GroupManager)
 
 ### Permission
+Permission instances are very simple objects that contains a string for the name. They are used by the clients, commands & groups to know whenever a client can perform an action. You can simply create a new Permission by `Permission perm = new Permission("permission.core");`, you then need to register it in the permissionMap of the PermissionManager like that : `PermissionManager.registerPermission(perm);`. You can then use this permission in your clients, commands are groups.
 
+[See more in the PermissionManager page](https://github.com/CupidonSauce173/netty-server-client-playground/wiki/PermissionManager)
 
