@@ -82,7 +82,7 @@ public void accessAdminPortal(Client client){
     }
 }
 ```
-
+You can always manipulate clients via the ClientManager, for more information, visit the page [ClientManager](https://github.com/CupidonSauce173/netty-server-client-playground/wiki/ClientManger).
 ### Command
 The Command class will execute a block of code when a client `/{cmdName} [args]` calls it. It's fairly simple to create a new command and it doesn't require you to build it like a client.
 
