@@ -29,3 +29,4 @@ This wiki is used for the listing the API, bugs & other useful information about
 3. [GroupManager](https://github.com/CupidonSauce173/netty-server-client-playground/wiki/GroupManager)
 4. [PermissionManager](https://github.com/CupidonSauce173/netty-server-client-playground/wiki/PermissionManager)
 5. [EventManager](https://github.com/CupidonSauce173/netty-server-client-playground/wiki/EventManager)
+6. [ClientManager](https://github.com/CupidonSauce173/netty-server-client-playground/wiki/ClientManager)
